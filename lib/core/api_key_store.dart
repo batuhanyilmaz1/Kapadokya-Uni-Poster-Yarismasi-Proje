@@ -7,7 +7,7 @@ class ApiKeyStore {
   ApiKeyStore._();
 
   static const String _embeddedGeminiApiKey =
-      'AIzaSyBd774l6xLlR_9pzm6ItrjCBpimhWGjuz0';
+      'your_gemini_api_key';
 
   static const String _envGeminiKey = String.fromEnvironment(
     'GEMINI_API_KEY',
