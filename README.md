@@ -52,7 +52,7 @@ flutter pub get
 flutter run -d windows   # veya -d chrome, -d <android-cihaz-id>, vb.
 ```
 
-OpenRouter API anahtarı `mobile_app/lib/core/api_key_store.dart` içinde gömülüdür; kendi anahtarınızla değiştirmek isterseniz ya bu dosyayı düzenleyin ya da çalıştırırken üzerine yazın:
+OpenRouter API anahtarı güvenlik nedeniyle kaynak koduna gömülmez; çalıştırırken ortam değişkeni olarak geçirilir (bkz. `mobile_app/lib/core/api_key_store.dart`):
 
 ```bash
 flutter run -d windows --dart-define=OPENROUTER_KEY=sk-or-v1-...
